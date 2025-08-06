@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{022CE394-4676-4B27-A115-0028C92FD2FA}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CimConsoleShell</RootNamespace>
+    <AssemblyName>CimConsoleShell</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x64' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>C:\Program Files\Cimatron\Cimatron\2025.0\Program</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x64' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>C:\Program Files\Cimatron\Cimatron\2025.0\Program</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimAppAccess.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimatronE.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimBaseAPI.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimDrftAPI.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimElectrodeAPI.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimMdlrAPI.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CIMMiscAPI.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimNcAPI.dll" />
+    <Reference Include="C:\Program Files\Cimatron\Cimatron\2025.0\Program\interop.CimServicesAPI.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CimatronAPIComCommandTest\CimatronAPIComCommandTest.csproj">
+      <Project>{c558be99-cbf4-4dcb-b60c-567895b63f47}</Project>
+      <Name>CimatronAPIComCommandTest</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
